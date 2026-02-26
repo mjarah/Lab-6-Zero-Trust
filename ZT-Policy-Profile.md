@@ -19,5 +19,3 @@ The Policy Engine enforces this by checking the user's location and device healt
 # Git Repository Metadata
 Project: Lab 6 - Zero Trust Policy
 Filename: ZT-Policy-Profile.md
-Commit Message: Lab 6 - Zero Trust Policy Profile https://github.com/mjarah/github-portfolio
-Due Date: March 2, 2026
